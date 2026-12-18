@@ -16,7 +16,7 @@ jobs:
           python-version: '3.x'
 
       - name: environment setup
-        run: pip install numpy
+        run: pip install -r requirements.txt
 
       - name: Run tests
         run: python test.py
