@@ -15,6 +15,9 @@ jobs:
         with:
           python-version: '3.x'
 
+      - name: environment setup
+        run: pip install numpy
+
       - name: Run tests
         run: python test.py
 
